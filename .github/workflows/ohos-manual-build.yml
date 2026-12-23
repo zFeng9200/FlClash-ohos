@@ -10,6 +10,7 @@ permissions:
   contents: write
 
 env:
+  GIT_LFS_SKIP_SMUDGE: 1
   FLUTTER_VERSION_OHOS: '3.47.7+ohos-0.0.1-pre'
   FLUTTER_BRANCH_OHOS: 'oh-3.47.7-preview'
   GO_VERSION: '1.26.4'
